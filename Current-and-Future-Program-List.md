@@ -1,22 +1,13 @@
-Program-------------------Description-------------------------Port #------------------Offical Website  
-Plex     Media Server   32400/web               Plex.tv
-
---WebTools Addon          Plex Addon                          33400                   https://github.com/ukdtom/WebTools.bundle
-
---Plex Update Script                                                                  https://github.com/mrworf/plexupdate
-
-#SickRage                 Show Automation Finder/Manager      8081                    https://github.com/SickRage/SickRage
-
-Mylar                     Comic Automation Finder/Manager     8090                    https://github.com/evilhero/mylar
-
-#CouchPotato              Video Automation Finder/Manager     5050                    https://github.com/CouchPotato
-/CouchPotatoServer
-
-Webmin                    Admin Server Web UI                 10000 https             http://Webmin.com
-
-#Headphones               Music Automation Finder/Manager     8181                    https://github.com/rembo10/headphones
-#Deluge w/ Web UI         P2P/Torrent Downloader              8112                    http://Deluge-torrent.org
-*ZoneMinder               Home Security Server                /zm                     https://Zoneminder.com
+1) Plex Media Server   Port used :32400/web    https://Plex.tv
+2) WebTools Plex Addon Port used :33400        https://github.com/ukdtom/WebTools.bundle
+3) Plex Update Script  https://github.com/mrworf/plexupdate
+4) SickRage - Show Automation Finder/Manager Port used :8081 https://github.com/SickRage/SickRage
+5) Mylar - Comic Automation Finder/Manager Port used :8090 https://github.com/evilhero/mylar
+6) CouchPotato - Video Automation Finder/Manager Port used :5050 https://github.com/CouchPotato/CouchPotatoServer
+7) Webmin - Admin Server Web UI Port used :10000 throu https only http://Webmin.com
+8) Headphones - Music Automation Finder/Manager Port used :8181 https://github.com/rembo10/headphones
+9) Deluge w/ Web UI - P2P/Torrent Downloader  Port used :8112 http://Deluge-torrent.org
+10) ZoneMinder - Home Security Server  (ip of server)/zm https://Zoneminder.com
 iRedMail                  Email Server with Firewall          imap143/smtp587         https://Iredmail.org
 --RoundCube Mail          Webmail UI                          /mail                   https://Roundcube.net
 Mybb                      Website Forum                       <website ip>            https://Mybb.com
@@ -45,4 +36,3 @@ Radarr                    Video Automation Finder/Manager                       
 
 
 ##deluged webui script -github.com/maulvi/Deluge-WebUI-Installer
-. . . . . . . . . . . . . . . . * 
