@@ -1,1 +1,2 @@
-1) under myapps/install/config/fstab needs to contain your current setup for easy Recovery/Install
+- under myapps/install/config/fstab needs to contain your current setup for easy Recovery/Install     
+- if using Plex backup and restore scripts change backup location and xxxusernamexxx in restore     
