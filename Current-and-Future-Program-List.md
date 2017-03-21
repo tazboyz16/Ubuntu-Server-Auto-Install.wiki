@@ -92,13 +92,22 @@ Data Management System
 Remote Login with Command line      
 (ip of server):22      
 
-------To be installed/Setup/Tried
+------To be installed/Setup/Tried      
+
 LazyLibrarian - Book Automation Finder/Manager       https://github.com/DobyTang/LazyLibrarian      
 Sonarr - Show Automation Finder/Manager           http://Sonarr.tv      
 NZBGet - Usenet Downloader                  https://github.com/nzbget/nzbget      
 Sabnzbd - Usenet Downloader                 https://Sabnzbd.org      
 Jackett - Add Custom Providers for Sonarr       https://github.com/Jackett/Jackett      
 Radarr - Video Automation Finder/Manager        https://github.com/Radarr/Radarr      
+Muximux - HTPC Manager       
+PlexSync      
+AutoSub - Subtitles      
+Sub-zero - Subtitles      
+Ubooquity - Comic and ebook      
+Mopidy with mopify and Moped       
+
+
 
 
 ##deluged webui script -github.com/maulvi/Deluge-WebUI-Installer
