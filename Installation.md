@@ -13,4 +13,4 @@ Steps on Ubuntu Desktop to create the Custom ISO
 -- make changes on default install
   At the end of the append line add ks=cdrom:/ks.cfg. You can remove quiet — and vga=788
 12) Add myapps to /opt/serveriso
-13)create ISO with sudo mkisofs -D -r -V "ATTENDLESS_UBUNTU" -cache-inodes -J -l -b isolinux/isolinux.bin -c isolinux/boot.cat -no-emul-boot -boot-load-size 4 -boot-info-table -o /opt/autoinstall.iso /opt/serveriso
+13) create ISO with sudo mkisofs -D -r -V "ATTENDLESS_UBUNTU" -cache-inodes -J -l -b isolinux/isolinux.bin -c isolinux/boot.cat -no-emul-boot -boot-load-size 4 -boot-info-table -o /opt/autoinstall.iso /opt/serveriso
