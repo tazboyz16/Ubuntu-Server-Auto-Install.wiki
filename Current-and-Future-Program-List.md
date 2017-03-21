@@ -106,7 +106,8 @@ AutoSub - Subtitles
 Sub-zero - Subtitles      
 Ubooquity - Comic and ebook      
 Mopidy with mopify and Moped       
-
+Shinobi      
+Blue Iris       
 
 
 
