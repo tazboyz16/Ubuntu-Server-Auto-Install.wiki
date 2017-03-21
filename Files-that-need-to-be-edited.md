@@ -1,0 +1,1 @@
+1) under myapps/install/config/fstab needs to contain your current setup for easy Recovery/Install
