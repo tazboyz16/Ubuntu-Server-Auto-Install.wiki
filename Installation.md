@@ -11,7 +11,7 @@ Steps on Ubuntu Desktop to create the Custom ISO
 10) Add the %POST commands from my example to your KS.cfg file for it to transfer the myapp folder over to Home Dir
 11) save the kickstart file ks.cfg to /opt/serveriso
 12) edit /opt/serveriso/isolinux/txt.cfg
--- make changes on default install
+ -- make changes on default install
   At the end of the append line add ks=cdrom:/ks.cfg. You can remove quiet — and vga=788
 13) Add myapps to /opt/serveriso
 14) create ISO with sudo mkisofs -D -r -V "ATTENDLESS_UBUNTU" -cache-inodes -J -l -b isolinux/isolinux.bin -c isolinux/boot.cat -no-emul-boot -boot-load-size 4 -boot-info-table -o /opt/autoinstall.iso /opt/serveriso
