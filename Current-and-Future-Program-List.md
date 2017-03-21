@@ -89,6 +89,7 @@ Web Interface for MYSQL
 25) MYSQL      
 Data Management System      
 26) SSH      
+Remote Login with Command line      
 (ip of server):22      
 
 ------To be installed/Setup/Tried
