@@ -28,12 +28,12 @@ MYSQL - Data Management System         install by repository
 SSH     (ip of server):22                      install by repository       
 
 ------To be installed/Setup/Tried
-LazyLibrarian - Book Automation Finder/Manager                              https://github.com/DobyTang/LazyLibrarian
-Sonarr - Show Automation Finder/Manager                              http://Sonarr.tv
-NZBGet - Usenet Downloader                                           https://github.com/nzbget/nzbget
-Sabnzbd - Usenet Downloader                                           https://Sabnzbd.org
-Jackett - Add Custom Providers for Sonarr                             https://github.com/Jackett/Jackett
-Radarr - Video Automation Finder/Manager                             https://github.com/Radarr/Radarr
+LazyLibrarian - Book Automation Finder/Manager       https://github.com/DobyTang/LazyLibrarian      
+Sonarr - Show Automation Finder/Manager           http://Sonarr.tv      
+NZBGet - Usenet Downloader                  https://github.com/nzbget/nzbget      
+Sabnzbd - Usenet Downloader                 https://Sabnzbd.org      
+Jackett - Add Custom Providers for Sonarr       https://github.com/Jackett/Jackett      
+Radarr - Video Automation Finder/Manager        https://github.com/Radarr/Radarr      
 
 
 ##deluged webui script -github.com/maulvi/Deluge-WebUI-Installer
