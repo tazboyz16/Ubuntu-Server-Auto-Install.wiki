@@ -2,4 +2,4 @@
 - if using Plex backup change backup location (/media/SystemBackup)   
      
 - xxxusernamexxx, xxxpasswordxxx, and xxxdomainxxx under:     
-  -- in Cleanup, Plex Backup and Restore, apache2 config files,      
+  -- in Cleanup.sh, Plexbackup.sh and Plexrestore.sh, apache2 config files,      
