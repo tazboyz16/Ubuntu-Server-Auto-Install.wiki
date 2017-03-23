@@ -94,12 +94,24 @@ Remote Login with Command line
 
 ------To be installed/Setup/Tried      
 
-LazyLibrarian - Book Automation Finder/Manager       https://github.com/DobyTang/LazyLibrarian      
-Sonarr - Show Automation Finder/Manager           http://Sonarr.tv      
-NZBGet - Usenet Downloader                  https://github.com/nzbget/nzbget      
-Sabnzbd - Usenet Downloader                 https://Sabnzbd.org      
-Jackett - Add Custom Providers for Sonarr       https://github.com/Jackett/Jackett      
-Radarr - Video Automation Finder/Manager        https://github.com/Radarr/Radarr      
+LazyLibrarian - Book Automation Finder/Manager       
+Port used 5299     
+https://github.com/DobyTang/LazyLibrarian      
+Sonarr - Show Automation Finder/Manager     
+Port used 8989      
+http://Sonarr.tv      
+NZBGet - Usenet Downloader     
+Port Used 6789     
+https://github.com/nzbget/nzbget      
+Sabnzbd - Usenet Downloader     
+Port Used 8080     
+https://Sabnzbd.org      
+Jackett - Add Custom Providers for Sonarr     
+Port Used 9117     
+https://github.com/Jackett/Jackett      
+Radarr - Video Automation Finder/Manager     
+Port used 7878     
+https://github.com/Radarr/Radarr      
 Muximux - HTPC Manager       
 PlexSync      
 AutoSub - Subtitles      
