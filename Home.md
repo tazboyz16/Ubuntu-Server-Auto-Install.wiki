@@ -16,6 +16,7 @@ Welcome to the Ubuntu-Server-Auto-Install wiki!
 [Radarr](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Radarr)
 [Samba](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Samba)     
 [SinusBot](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Sinusbot)          
+[Sonarr](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Sonarr)     
 [TeamSpeak Server](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Teamspeak-Server)     
 [Webmin](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Webmin)     
 [ZoneMinder](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Zoneminder)     
