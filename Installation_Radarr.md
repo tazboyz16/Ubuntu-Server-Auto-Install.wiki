@@ -1,0 +1,1 @@
+If Radarr does not restart after an update theres commented out line in systemd service file for Radarr 
