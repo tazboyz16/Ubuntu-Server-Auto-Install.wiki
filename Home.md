@@ -13,7 +13,7 @@ Welcome to the Ubuntu-Server-Auto-Install wiki!
 [Mylar](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Mylar)     
 [NoIP2- DDNS Updater](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_NoIP)     
 [Plex Media Server](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Plex-Media-Server)     
-[Radarr](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Radarr)
+[Radarr](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Radarr)     
 [Samba](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Samba)     
 [SinusBot](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Sinusbot)          
 [Sonarr](https://github.com/tazboyz16/Ubuntu-Server-Auto-Install/wiki/Installation_Sonarr)     
