@@ -1,6 +1,4 @@
-1) Plex Media Server      
-Port used (ip of server):32400/web      
-Website - https://Plex.tv      
+1) Plex Media Server  ---  Port used (ip of server):32400/web  ---  Website - https://Plex.tv      
 2) WebTools Plex Addon      
 Port used (ip of server):33400      
 Website - https://github.com/ukdtom/WebTools.bundle      
