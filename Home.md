@@ -1,1 +1,1 @@
-Welcome to the Ubuntu-Server-Auto-Install wiki!
+### Welcome to the Ubuntu-Server-Auto-Install wiki!
