@@ -113,8 +113,7 @@ Radarr - Video Automation Finder/Manager
 Port used 7878     
 https://github.com/Radarr/Radarr      
 Muximux - HTPC Manager       
-PlexSync      
-AutoSub - Subtitles      
+PlexSync         
 Sub-zero - Subtitles      
 Ubooquity - Comic and ebook      
 Mopidy with mopify and Moped       
