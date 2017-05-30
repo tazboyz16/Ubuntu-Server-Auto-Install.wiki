@@ -1,11 +1,11 @@
+Media Servers
 1) Plex Media Server  ---  Port used (ip of server):32400/web  ---  Website - https://Plex.tv      
-2) WebTools Plex Addon      
-Port used (ip of server):33400      
-Website - https://github.com/ukdtom/WebTools.bundle      
-3) Plex Update Script      
-Website - https://github.com/mrworf/plexupdate      
-4) SickRage      
-Show Automation Finder/Manager      
+ WebTools Plex Addon  ---  Port used (ip of server):33400  ---   Website - https://github.com/ukdtom/WebTools.bundle      
+ Plex Update Script  ---  Website - https://github.com/mrworf/plexupdate      
+
+2) Emby Media Server  ---  Port used (ip of server):8920  ---  Website - https://Emby.media      
+
+4) SickRage  ---  Show Automation Finder/Manager      
 Port used (ip of server):8081      
 Website - https://github.com/SickRage/SickRage      
 5) Mylar      
@@ -57,9 +57,7 @@ Website - https://Sinusbot-installer.de
 Updates IP for Noip DNS      
 Port used (ip of server):8254      
 Website - http://Noip.com      
-18) Emby Media Server      
-Port used (ip of server):8920      
-Website - https://Emby.media      
+
 19) Grive      
 Google Drive Sync      
 Website - https://github.com/vitalif/grive2      
