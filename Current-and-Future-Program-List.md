@@ -5,13 +5,8 @@ Media Servers
 
 2) Emby Media Server  ---  Port used (ip of server):8920  ---  Website - https://Emby.media      
 
-4) SickRage  ---  Show Automation Finder/Manager      
-Port used (ip of server):8081      
-Website - https://github.com/SickRage/SickRage      
-5) Mylar      
-Comic Automation Finder/Manager      
-Port used (ip of server):8090      
-Website - https://github.com/evilhero/mylar      
+4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  Website - https://github.com/SickRage/SickRage      
+5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  Website - https://github.com/evilhero/mylar      
 6) CouchPotato      
 Video Automation Finder/Manager      
 Port used (ip of server):5050      
