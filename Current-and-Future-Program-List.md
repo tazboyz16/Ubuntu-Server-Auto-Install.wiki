@@ -6,27 +6,26 @@ Media Servers
 2) Emby Media Server  ---  Port used (ip of server):8920  ---  https://Emby.media      
 
 4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  https://github.com/SickRage/SickRage      
+
 5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  https://github.com/evilhero/mylar      
+
 6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  https://github.com/CouchPotato/CouchPotatoServer      
+
 7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  http://Webmin.com      
+
 8) Headphones  ---  Music Automation Finder/Manager  ---  Port used (ip of server):8181  ---  https://github.com/rembo10/headphones      
+
 9) Deluge w/ Web UI  ---  P2P/Torrent Downloader  ---  Port used (ip of server):8112  ---  http://Deluge-torrent.org      
+
 10) ZoneMinder  ---  Home Security Server  ---  (ip of server)/zm  ---  https://Zoneminder.com      
+
 11) iRedMail  ---  Email Server with Firewall Ports  ---  Ports used imap143/smtp587  ---  https://iredmail.org      
 12) RoundCube Mail  ---  Webmail UI  ---  (ip of server)/mail  ---  https://Roundcube.net      
-13) Mybb      
-Website Forum      
-(ip of server)      
-Website - https://Mybb.com      
-14) Sinusbot      
-Music Server For TS3      
-Port used (ip of server):8087      
-Website - http://Sinusbot.com      
-15) Youtube-DL      
-Video Downloader for SinusBot      
-Website - https://github.com/rg3/youtube-dl      
-16) Sinusbot install script      
-Website - https://Sinusbot-installer.de      
+    
+14) Sinusbot  ---  Music Server For TS3  ---  Port used (ip of server):8087  ---  http://Sinusbot.com      
+ Youtube-DL  ---  Video Streamer for SinusBot  ---  https://github.com/rg3/youtube-dl      
+ Sinusbot install script  ---  https://Sinusbot-installer.de      
+
 17) Noip2      
 Updates IP for Noip DNS      
 Port used (ip of server):8254      
