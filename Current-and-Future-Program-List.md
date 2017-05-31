@@ -7,14 +7,8 @@ Media Servers
 
 4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  Website - https://github.com/SickRage/SickRage      
 5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  Website - https://github.com/evilhero/mylar      
-6) CouchPotato      
-Video Automation Finder/Manager      
-Port used (ip of server):5050      
-Website - https://github.com/CouchPotato/CouchPotatoServer      
-7) Webmin      
-Admin Server Web UI      
-Port used (ip of server):10000 throu https only
-Website - http://Webmin.com      
+6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  Website - https://github.com/CouchPotato/CouchPotatoServer      
+7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  Website - http://Webmin.com      
 8) Headphones      
 Music Automation Finder/Manager      
 Port used (ip of server):8181      
