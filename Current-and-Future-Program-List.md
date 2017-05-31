@@ -31,22 +31,13 @@ Media Servers
 19) Grive  ---  Google Drive Sync  ---  https://github.com/vitalif/grive2      
 
 20) Teamspeak3 Server  ---  Voip Chat  ---  Ports used (ip of server):9987/10011/30033  --- http://Teamspeak.com      
-
-21) Letsencrypt      
-Free SSL Cert Creator      
-Ports required is 80/443 for install only      
-Website - https://Letsencrypt.org      
-
-
+  
 Ubuntu System install Programs - install by repository      
  
-22) Samba      
-Windows File Sharing      
-(ip of server):138/139/389/445           
-23) Apache2      
-Web Server      
-HTTP80/SSL443
-24) Phpmyadmin      
+Samba      
+Apache2      
+-Letsencrypt  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew  ---  https://Letsencrypt.org     
+Phpmyadmin      
 Web Interface for MYSQL      
 (ip of server)/phpmyadmin      
 25) MYSQL      
@@ -74,7 +65,9 @@ Port Used 9117
 https://github.com/Jackett/Jackett      
 Radarr - Video Automation Finder/Manager     
 Port used 7878     
-https://github.com/Radarr/Radarr      
+https://github.com/Radarr/Radarr
+
+      
 Muximux - HTPC Manager       
 PlexSync         
 Sub-zero - Subtitles      
