@@ -26,18 +26,12 @@ Media Servers
  Youtube-DL  ---  Video Streamer for SinusBot  ---  https://github.com/rg3/youtube-dl      
  Sinusbot install script  ---  https://Sinusbot-installer.de      
 
-17) Noip2      
-Updates IP for Noip DNS      
-Port used (ip of server):8254      
-Website - http://Noip.com      
+17) Noip2  ---  Updates IP for Noip DDNS  ---  Port used (ip of server):8254  ---  http://Noip.com      
 
-19) Grive      
-Google Drive Sync      
-Website - https://github.com/vitalif/grive2      
-20) Teamspeak3 Server      
-Voip Chat      
-Ports used (ip of server):9987/10011/30033      
-Website - http://Teamspeak.com      
+19) Grive  ---  Google Drive Sync  ---  https://github.com/vitalif/grive2      
+
+20) Teamspeak3 Server  ---  Voip Chat  ---  Ports used (ip of server):9987/10011/30033  --- http://Teamspeak.com      
+
 21) Letsencrypt      
 Free SSL Cert Creator      
 Ports required is 80/443 for install only      
