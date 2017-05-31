@@ -1,14 +1,14 @@
 Media Servers
-1) Plex Media Server  ---  Port used (ip of server):32400/web  ---  Website - https://Plex.tv      
- WebTools Plex Addon  ---  Port used (ip of server):33400  ---   Website - https://github.com/ukdtom/WebTools.bundle      
- Plex Update Script  ---  Website - https://github.com/mrworf/plexupdate      
+1) Plex Media Server  ---  Port used (ip of server):32400/web  ---  https://Plex.tv      
+ WebTools Plex Addon  ---  Port used (ip of server):33400  ---  https://github.com/ukdtom/WebTools.bundle      
+ Plex Update Script  ---  https://github.com/mrworf/plexupdate      
 
-2) Emby Media Server  ---  Port used (ip of server):8920  ---  Website - https://Emby.media      
+2) Emby Media Server  ---  Port used (ip of server):8920  ---  https://Emby.media      
 
-4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  Website - https://github.com/SickRage/SickRage      
-5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  Website - https://github.com/evilhero/mylar      
-6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  Website - https://github.com/CouchPotato/CouchPotatoServer      
-7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  Website - http://Webmin.com      
+4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  https://github.com/SickRage/SickRage      
+5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  https://github.com/evilhero/mylar      
+6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  https://github.com/CouchPotato/CouchPotatoServer      
+7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  http://Webmin.com      
 8) Headphones      
 Music Automation Finder/Manager      
 Port used (ip of server):8181      
