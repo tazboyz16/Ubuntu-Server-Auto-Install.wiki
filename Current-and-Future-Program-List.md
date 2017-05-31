@@ -34,39 +34,22 @@ Media Servers
   
 Ubuntu System install Programs - install by repository      
  
-Samba      
-Apache2      
--Letsencrypt  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew  ---  https://Letsencrypt.org     
-Phpmyadmin      
-Web Interface for MYSQL      
-(ip of server)/phpmyadmin      
-25) MYSQL      
-Data Management System      
-26) SSH      
-Remote Login with Command line      
-(ip of server):22      
+-Samba      
+-Apache2      
+--Letsencrypt  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew  ---  https://Letsencrypt.org     
+-Phpmyadmin         
+-MYSQL      
+-SSH      
+
 
 ------To be installed/Setup/Tried      
 
-LazyLibrarian - Book Automation Finder/Manager       
-Port used 5299     
-https://github.com/DobyTang/LazyLibrarian      
-Sonarr - Show Automation Finder/Manager     
-Port used 8989      
-http://Sonarr.tv      
-NZBGet - Usenet Downloader     
-Port Used 6789     
-https://github.com/nzbget/nzbget      
-Sabnzbd - Usenet Downloader     
-Port Used 8080     
-https://Sabnzbd.org      
-Jackett - Add Custom Providers for Sonarr     
-Port Used 9117     
-https://github.com/Jackett/Jackett      
-Radarr - Video Automation Finder/Manager     
-Port used 7878     
-https://github.com/Radarr/Radarr
-
+LazyLibrarian --- Book Automation Finder/Manager --- Port used 5299 --- https://github.com/DobyTang/LazyLibrarian      
+Sonarr --- Show Automation Finder/Manager --- Port used 8989 --- http://Sonarr.tv      
+NZBGet --- Usenet Downloader --- Port Used 6789 --- https://github.com/nzbget/nzbget      
+Sabnzbd --- Usenet Downloader --- Port Used 8080 --- https://Sabnzbd.org      
+Jackett --- Add Custom Providers for Sonarr --- Port Used 9117 --- https://github.com/Jackett/Jackett      
+Radarr --- Video Automation Finder/Manager --- Port used 7878 --- https://github.com/Radarr/Radarr
       
 Muximux - HTPC Manager       
 PlexSync         
