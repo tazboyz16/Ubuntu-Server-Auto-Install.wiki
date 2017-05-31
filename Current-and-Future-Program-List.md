@@ -9,18 +9,9 @@ Media Servers
 5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  https://github.com/evilhero/mylar      
 6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  https://github.com/CouchPotato/CouchPotatoServer      
 7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  http://Webmin.com      
-8) Headphones      
-Music Automation Finder/Manager      
-Port used (ip of server):8181      
-Website - https://github.com/rembo10/headphones      
-9) Deluge w/ Web UI      
-P2P/Torrent Downloader      
-Port used (ip of server):8112      
-Website http://Deluge-torrent.org      
-10) ZoneMinder      
-Home Security Server      
-(ip of server)/zm      
-Website - https://Zoneminder.com      
+8) Headphones  ---  Music Automation Finder/Manager  ---  Port used (ip of server):8181  ---  https://github.com/rembo10/headphones      
+9) Deluge w/ Web UI  ---  P2P/Torrent Downloader  ---  Port used (ip of server):8112  ---  http://Deluge-torrent.org      
+10) ZoneMinder  ---  Home Security Server  ---  (ip of server)/zm  ---  https://Zoneminder.com      
 11) iRedMail      
 Email Server with Firewall Ports      
 Ports used imap143/smtp587      
