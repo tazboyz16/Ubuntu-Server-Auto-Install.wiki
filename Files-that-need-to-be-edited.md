@@ -14,6 +14,6 @@
 1)deluge_webui.sh - Change xxxusernamexxx  
   **Install/HTPCManager Folder**  
 1)HTPCManager.sh - Change xxxusernamexxx  
-  **Install/Headphones Folder**
+  **Install/Headphones Folder**  
 1)headphones-installer.sh - Change xxxusernamexxx  
  **Install/
