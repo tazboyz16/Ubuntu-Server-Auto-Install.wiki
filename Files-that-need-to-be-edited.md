@@ -1,7 +1,7 @@
 1)ks-example.cfg - Copy everything below %packages to your ks.cfg  
   **Myapps Folder**  
-1)Cleanup.sh - Change xxxusernamexxx 5 differ spots  
-2)FirstbootInstall.sh - Change xxxusernamexxx multiple times for each program listed  
+1)Cleanup.sh - Change xxxusernamexxx  
+2)FirstbootInstall.sh - Change xxxusernamexxx  
   **Install/Apache2 Folder**  
 1)000-default.conf - Change xxxusernamexxx and xxxdomainxxx  
 2)Apache2-install.sh - Change xxxusernamexxx  
@@ -12,5 +12,8 @@
 1)couchpotato-installer.sh - Change xxxusernamexxx  
   **Install/Deluge Folder**  
 1)deluge_webui.sh - Change xxxusernamexxx  
-  **Install/HTPSManager Folder**  
-1)
+  **Install/HTPCManager Folder**  
+1)HTPCManager.sh - Change xxxusernamexxx  
+  **Install/Headphones Folder**
+1)headphones-installer.sh - Change xxxusernamexxx  
+ **Install/
