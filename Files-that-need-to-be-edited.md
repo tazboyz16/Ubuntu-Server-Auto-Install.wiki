@@ -22,12 +22,12 @@
 2)Add Headphones.txt of your current setup and enable restore in installer  
  **Install/Iredmail Folder**  
 1)Add config of setup after running iredmail setup (Run installer to create config file of settings and add to have a differ Admin account then Postmaster)  
-   export FIRST_DOMAIN='xxxx'  
-   export DOMAIN_ADMIN_NAME='xxxusernamexxx  '  
-   export SITE_ADMIN_NAME='xxxusernamexxx  @tazserver.noip.me'  
-   export DOMAIN_ADMIN_PASSWD_PLAIN='xxx'  
-   export DOMAIN_ADMIN_PASSWD='xxx'  
-   export SITE_ADMIN_PASSWD='xxx'  
-   export FIRST_USER='xxxusernamexxx  '  
-   export FIRST_USER_PASSWD='xxxx'  
-   export FIRST_USER_PASSWD_PLAIN='xxx'  
+   export FIRST_DOMAIN='xxxdomainxxx'  
+   export DOMAIN_ADMIN_NAME='xxxusernamexxx'  
+   export SITE_ADMIN_NAME='xxxusernamexxx@xxxdomainxxx'  
+   export DOMAIN_ADMIN_PASSWD_PLAIN='xxxpasswordxxx'  
+   export DOMAIN_ADMIN_PASSWD='xxxpasswordxxx'  
+   export SITE_ADMIN_PASSWD='xxxpasswordxxx'  
+   export FIRST_USER='xxxusernamexxx'  
+   export FIRST_USER_PASSWD='xxxpasswordxxx'  
+   export FIRST_USER_PASSWD_PLAIN='xxxpasswordxxx'  
