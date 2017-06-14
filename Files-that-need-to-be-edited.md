@@ -32,4 +32,5 @@
    export FIRST_USER_PASSWD='xxxpasswordxxx'  
    export FIRST_USER_PASSWD_PLAIN='xxxpasswordxxx'  
  **Install/Jackett Folder**  
-1)
+1)jackettinstall.sh - Change xxxusernamexxx  
+ **Install/Kodi Folder**  
