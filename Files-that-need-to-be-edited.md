@@ -16,4 +16,4 @@
 1)HTPCManager.sh - Change xxxusernamexxx  
   **Install/Headphones Folder**  
 1)headphones-installer.sh - Change xxxusernamexxx  
- **Install/ **  
+ **Install/ Folder**  
