@@ -8,13 +8,16 @@
 3)Certbot.sh - Change xxxusernamexxx and xxxdomainxxx  
 4)Mysql.sh - Change xxxusernamexxx and xxxpasswordxxx   
 5)cli.ini - Change xxxusernamexxx and xxxdomainxxx  
-6)Add www.tar.bz2 of your current backup and enable restore in installer
+6)Add www.tar.bz2 of your current backup and enable restore in installer  
   **Install/CouchPotato Folder**  
 1)couchpotato-installer.sh - Change xxxusernamexxx  
+2)Add CouchPotato.txt of your current setup and enable restore in installer  
   **Install/Deluge Folder**  
 1)deluge_webui.sh - Change xxxusernamexxx  
+2)Add web.conf and core.conf of your current setup and enable restore in installer  
   **Install/HTPCManager Folder**  
 1)HTPCManager.sh - Change xxxusernamexxx  
   **Install/Headphones Folder**  
 1)headphones-installer.sh - Change xxxusernamexxx  
+2)Add Headphones.txt of your current setup and enable restore in installer  
  **Install/ Folder**  
