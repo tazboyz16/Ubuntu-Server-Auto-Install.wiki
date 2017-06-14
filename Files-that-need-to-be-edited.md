@@ -21,7 +21,7 @@
 1)headphones-installer.sh - Change xxxusernamexxx  
 2)Add Headphones.txt of your current setup and enable restore in installer  
  **Install/Iredmail Folder**  
-1)Add config of setup after running iredmail setup (Run installer to create config file of settings and add to have a differ Admin account then Postmaster)  
+1)Add config file of setup after running iredmail setup (Run installer to create config file of settings and add below to have a differ Admin account then Postmaster)  
    export FIRST_DOMAIN='xxxdomainxxx'  
    export DOMAIN_ADMIN_NAME='xxxusernamexxx'  
    export SITE_ADMIN_NAME='xxxusernamexxx@xxxdomainxxx'  
@@ -31,3 +31,5 @@
    export FIRST_USER='xxxusernamexxx'  
    export FIRST_USER_PASSWD='xxxpasswordxxx'  
    export FIRST_USER_PASSWD_PLAIN='xxxpasswordxxx'  
+ **Install/Jackett Folder**  
+1)
