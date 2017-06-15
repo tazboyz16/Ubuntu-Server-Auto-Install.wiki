@@ -33,4 +33,5 @@
    export FIRST_USER_PASSWD_PLAIN='xxxpasswordxxx'  
  **Install/Jackett Folder**  
 1)jackettinstall.sh - Change xxxusernamexxx  
- **Install/Kodi Folder**  
+ **Install/Lazylibrarian Folder**  
+1)Lazylibrarian.sh - Change xxxusernamexxx  
