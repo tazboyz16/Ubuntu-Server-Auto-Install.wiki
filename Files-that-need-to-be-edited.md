@@ -35,3 +35,5 @@
 1)jackettinstall.sh - Change xxxusernamexxx  
  **Install/Lazylibrarian Folder**  
 1)Lazylibrarian.sh - Change xxxusernamexxx  
+  **Install/Mylar Folder**  
+1)
