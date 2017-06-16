@@ -36,4 +36,5 @@
  **Install/Lazylibrarian Folder**  
 1)Lazylibrarian.sh - Change xxxusernamexxx  
   **Install/Mylar Folder**  
-1)
+1)mylar-installer.sh - Change xxxusernamexxx
+2)Add Mylar.txt of your current setup and enable restore in installer
