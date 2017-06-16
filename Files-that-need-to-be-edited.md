@@ -40,3 +40,12 @@
 2)Add Mylar.txt of your current setup and enable restore in installer  
   **Install/Noip2 Folder**  
 1)Noip2Install.sh - Change xxxusernamexxx and xxxpasswordxxx  
+  **Install/Organizr Folder**  
+1)Organizr.sh - Change xxxusernamexxx  
+  **Install/Plex Folder**  
+1)plexinstall.sh - Change xxxusernamexxx  
+  **Install/PlexAddons Folder**  
+1)PlexAddons.sh - Change xxxusernamexxx  
+2)Webtools.sh - Change xxxusernamexxx  
+3)ombi.sh - Change xxxusernamexxx  
+4)plexpy.sh - Change xxxusernamexxx  
