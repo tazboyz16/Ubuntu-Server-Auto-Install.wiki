@@ -49,3 +49,5 @@
 2)Webtools.sh - Change xxxusernamexxx  
 3)ombi.sh - Change xxxusernamexxx  
 4)plexpy.sh - Change xxxusernamexxx  
+  **Install/Radarr Folder**  
+1)radarrinstall.sh - Change xxxusernamexxx  
