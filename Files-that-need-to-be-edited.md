@@ -54,4 +54,6 @@
   **Install/Samba Folder**  
 1)samba.sh - Change xxxusernamexxx and xxxpasswordxxx  
   **Install/Shinobi Folder**  
-1)Shinobi.sh - Change xxxusernamexxx 
+1)Shinobi.sh - Change xxxusernamexxx  
+  **Install/Sickrage Folder**  
+1)sickrage-installer.sh - Change xxxusernamexxx 
