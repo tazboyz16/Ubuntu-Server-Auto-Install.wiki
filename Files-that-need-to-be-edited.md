@@ -51,3 +51,7 @@
 4)plexpy.sh - Change xxxusernamexxx  
   **Install/Radarr Folder**  
 1)radarrinstall.sh - Change xxxusernamexxx  
+  **Install/Samba Folder**  
+1)samba.sh - Change xxxusernamexxx and xxxpasswordxxx  
+  **Install/Shinobi Folder**  
+1)Shinobi.sh - Change xxxusernamexxx 
