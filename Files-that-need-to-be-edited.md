@@ -56,4 +56,22 @@
   **Install/Shinobi Folder**  
 1)Shinobi.sh - Change xxxusernamexxx  
   **Install/Sickrage Folder**  
-1)sickrage-installer.sh - Change xxxusernamexxx 
+1)sickrage-installer.sh - Change xxxusernamexxx  
+  **Install/SinusBot Folder**  
+1)sinusbot.sh - Change xxxusernamexxx  
+  **Install/Sonarr Folder**  
+1)Sonarrinstall.sh - Change xxxusernamexxx  
+  **Install/System Folder**  
+1)Cronjobs.sh - Change xxxusernamexxx  
+2)Installserver.service - Change xxxusernamexxx  
+3)SystemupdateCronjobs.txt - Change xxxusernamexxx  
+4)host.txt - Change xxxdomainxxx, xxxPcNamexxx, and xxxStaticIpaddressxxx   
+  **Install/TeamSpeak3 Folder**  
+1)ts3install.sh - Change xxxusernamexxx , and xxxpasswordxxx  
+  **Install/Ubooquity Folder**  
+1)Ubooquity.sh - Change xxxusernamexxx  
+  **Install/Webmin Folder**  
+1)webmin-installer.sh - Change xxxusernamexxx  
+  **Install/Zoneminder Folder**  
+1)zm.conf - Change xxxpasswordxxx  
+2)
