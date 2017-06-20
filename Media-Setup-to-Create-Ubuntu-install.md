@@ -15,4 +15,4 @@ Steps on Ubuntu Desktop to create the Custom ISO
 14) create ISO with sudo mkisofs -D -r -V "ATTENDLESS_UBUNTU" -cache-inodes -J -l -b isolinux/isolinux.bin -c isolinux/boot.cat -no-emul-boot -boot-load-size 4 -boot-info-table -o /opt/autoinstall.iso /opt/serveriso
 15) Rerun sudo chmod -R 777 /opt to gain rights to iso file
 
-For my Media server protection I will be removing username, passwords, and etc with xxxusernamexxx and xxxpasswordxxx, and etc to help with replacing with credentials easy
+Edit files for xxxusernamexxx, xxxpasswordxxx, xxxPcnamexxx, and xxxdomainxxx to help with replacing with credentials easy
