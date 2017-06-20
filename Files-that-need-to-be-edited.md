@@ -1,3 +1,4 @@
+
 1)ks-example.cfg - Copy everything below %packages to your ks.cfg  
   **Myapps Folder**  
 1)Cleanup.sh - Change xxxusernamexxx  
