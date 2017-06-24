@@ -54,7 +54,9 @@ Radarr --- Video Automation Finder/Manager --- Port used 7878 --- https://github
 Muximux - HTPC Manager       
 PlexSync         
 Sub-zero - Subtitles      
-Ubooquity - Comic and ebook      
+Ubooquity - Comic and ebook --Port 2022     
 Mopidy with mopify and Moped       
 Shinobi      
-Blue Iris       
+Blue Iris  
+
+TS3 Update Script pastebin.com/M6iQ6RaY     
