@@ -1,23 +1,23 @@
 Apache - /var/www/html  
-CouchPotato -   
-Deluged -   
+CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf  
+Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
 Emby Server -  
 HTPCManager -   
-HeadPhones -   
+HeadPhones - /opt/headphones/config.ini  
 Jackett -  
 Lazylibrarian -  
 Madsonic -  
 Muximux -  
-Mylar -  
+Mylar - /opt/mylar/config.ini  
 Plex -  
 Ombi (Plex Requests) -  
 PlexPy -  
 Radarr -  
 Shinobi -  
-Sickrage -   
-SinusBot -   
+Sickrage - /opt/SickRage/ for folder Cache and Files failed.db,sickbeard.db, and cache.db   
+SinusBot - (according to forums its the data folder... will be testing out)  
 Sonarr -   
 TeamSpeak3 -   
 Ubooquity -   
-Webmin -   
+Webmin - /etc/webmin/system-status/config and /etc/webmin/miniserv.conf  
 Zoneminder -   
