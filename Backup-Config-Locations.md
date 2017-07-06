@@ -1,4 +1,4 @@
-Ones with "*" I have yet to test for the Config Files
+---Ones with "*" I have yet to test for the Config Files    
 Apache - /var/www/html  
 CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf  
 Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
