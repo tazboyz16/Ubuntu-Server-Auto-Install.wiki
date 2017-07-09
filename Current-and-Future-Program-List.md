@@ -10,24 +10,22 @@ Media Servers
 Programs
 1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
 2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
-6) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
-7) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000        
-8) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
-9) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
-10) ZoneMinder  ---  Home Security Server  ---  (ip of server)/zm  ---  https://Zoneminder.com      
-
-11) iRedMail  ---  Email Server with Firewall Ports  ---  Ports used imap143/smtp587  ---  https://iredmail.org      
-12) RoundCube Mail  ---  Webmail UI  ---  (ip of server)/mail  ---  https://Roundcube.net      
-    
-14) Sinusbot  ---  Music Server For TS3  ---  Port used (ip of server):8087  ---  http://Sinusbot.com      
- Youtube-DL  ---  Video Streamer for SinusBot  ---  https://github.com/rg3/youtube-dl      
+3) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
+4) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
+5) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
+6) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
+7) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
+8) [iRedMail](https://iredmail.org)  ---  Email Server with Firewall Ports  ---  Ports imap143/smtp587         
+9) [RoundCube Mail](https://Roundcube.net)  ---  Webmail UI  ---  (ip of server)/mail             
+10) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
+ [Youtube-DL](https://github.com/rg3/youtube-dl)  ---  Video Streamer for SinusBot         
  Sinusbot install script  ---  https://Sinusbot-installer.de      
 
-17) Noip2  ---  Updates IP for Noip DDNS  ---  Port used (ip of server):8254  ---  http://Noip.com      
+11) Noip2  ---  Updates IP for Noip DDNS  ---  Port used (ip of server):8254  ---  http://Noip.com      
 
-19) Grive  ---  Google Drive Sync  ---  https://github.com/vitalif/grive2      
+12) Grive  ---  Google Drive Sync  ---  https://github.com/vitalif/grive2      
 
-20) Teamspeak3 Server  ---  Voip Chat  ---  Ports used (ip of server):9987/10011/30033  --- http://Teamspeak.com      
+13) Teamspeak3 Server  ---  Voip Chat  ---  Ports used (ip of server):9987/10011/30033  --- http://Teamspeak.com      
   
 Ubuntu System install Programs - install by repository      
  
