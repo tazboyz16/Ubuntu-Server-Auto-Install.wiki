@@ -1,3 +1,5 @@
+All Programs with ' * ' have conflicting Port numbers  
+  
 Media Servers
 1) [Plex Media Server](https://Plex.tv )  ---  Port 32400/web       
  [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port 33400      
