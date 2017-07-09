@@ -19,26 +19,16 @@ Programs
 9) [RoundCube Mail](https://Roundcube.net)  ---  Webmail UI  ---  (ip of server)/mail             
 10) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
  [Youtube-DL](https://github.com/rg3/youtube-dl)  ---  Video Streamer for SinusBot         
- Sinusbot install script  ---  https://Sinusbot-installer.de      
-
-11) Noip2  ---  Updates IP for Noip DDNS  ---  Port used (ip of server):8254  ---  http://Noip.com      
-
-12) Grive  ---  Google Drive Sync  ---  https://github.com/vitalif/grive2      
-
-13) Teamspeak3 Server  ---  Voip Chat  ---  Ports used (ip of server):9987/10011/30033  --- http://Teamspeak.com      
+ [Sinusbot install script](https://Sinusbot-installer.de)      
+11) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
+12) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
+13) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
   
 Ubuntu System install Programs - install by repository      
- 
--Samba      
--Apache2      
+-Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH
 --Letsencrypt  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew  ---  https://Letsencrypt.org     
--Phpmyadmin         
--MYSQL      
--SSH      
-
 
 ------To be installed/Setup/Tried      
-
 LazyLibrarian --- Book Automation Finder/Manager --- Port used 5299 --- https://github.com/DobyTang/LazyLibrarian      
 Sonarr --- Show Automation Finder/Manager --- Port used 8989 --- http://Sonarr.tv      
 NZBGet --- Usenet Downloader --- Port Used 6789 --- https://github.com/nzbget/nzbget      
