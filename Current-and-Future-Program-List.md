@@ -5,21 +5,15 @@ Media Servers
  [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181   
  [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579
     
-2) [Emby Media Server](https://Emby.media)  ---  Port used (ip of server):8920        
+2) [Emby Media Server](https://Emby.media)  ---  Port 8920        
    
 Programs
-1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081        
-
-2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090        
-
-6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  https://github.com/CouchPotato/CouchPotatoServer      
-
-7) Webmin  ---  Admin Server Web UI  ---  Port used (ip of server):10000 throu https only  ---  http://Webmin.com      
-
-8) Headphones  ---  Music Automation Finder/Manager  ---  Port used (ip of server):8181  ---  https://github.com/rembo10/headphones      
-
-9) Deluge w/ Web UI  ---  P2P/Torrent Downloader  ---  Port used (ip of server):8112  ---  http://Deluge-torrent.org      
-
+1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
+2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
+6) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
+7) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000        
+8) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
+9) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
 10) ZoneMinder  ---  Home Security Server  ---  (ip of server)/zm  ---  https://Zoneminder.com      
 
 11) iRedMail  ---  Email Server with Firewall Ports  ---  Ports used imap143/smtp587  ---  https://iredmail.org      
