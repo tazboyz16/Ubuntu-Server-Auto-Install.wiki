@@ -11,12 +11,21 @@ Media Managers
 2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 3) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
 4) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
+5)[Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
+[Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
+6)[Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
+7)[LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
+8)[Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
+   
+Downloaders   
+1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
+2)[NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
+3)[Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
    
 Tools  
 1) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
-2) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
-3) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
-4) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
+2) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
+3) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
 
 VOIP Server
 1) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
@@ -27,28 +36,18 @@ VOIP Server
 Home Security 
 1) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
 2) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080
-
+  
 Email Server  
 1) [iRedMail](https://iredmail.org)  ---  Email Server with Firewall Ports  ---  Ports imap143/smtp587         
    [RoundCube Mail](https://Roundcube.net)  ---  Webmail UI  ---  (ip of server)/mail             
-
-
-
+  
 Ubuntu System install Programs - install by repository      
 -Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH    
 --[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
-
+  
 ------To be installed/Setup/Tried      
-[LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
-[Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989       
-[NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
-[Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
-[Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
-[Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
-      
 Muximux - HomeTheaterPC Manager       
 PlexSync               
-[Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
 Mopidy with mopify and Moped       
 Blue Iris  
 
