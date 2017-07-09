@@ -1,9 +1,9 @@
 Media Servers
 1) [Plex Media Server](https://Plex.tv )  ---  Port used (ip of server):32400/web       
  [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port used (ip of server):33400      
- Plex Update Script  ---  https://github.com/mrworf/plexupdate      
+ [Plex Update Script](https://github.com/mrworf/plexupdate)          
 
-2) Emby Media Server  ---  Port used (ip of server):8920  ---  https://Emby.media      
+2) [Emby Media Server](https://Emby.media)  ---  Port used (ip of server):8920        
 
 4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  https://github.com/SickRage/SickRage      
 
