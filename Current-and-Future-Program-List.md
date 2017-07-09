@@ -11,16 +11,16 @@ Media Managers
 2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 3) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
 4) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
-5)[Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
+5) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
 [Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
-6)[Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
-7)[LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
-8)[Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
+6) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
+7) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
+8) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
    
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
-2)[NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
-3)[Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
+2) [NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
+3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
    
 Tools  
 1) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
