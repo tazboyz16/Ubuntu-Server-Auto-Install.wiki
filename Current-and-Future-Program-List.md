@@ -2,7 +2,7 @@ Media Servers
 1) [Plex Media Server](https://Plex.tv )  ---  Port 32400/web       
  [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port 33400      
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
- [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181   
+ [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181 *  
  [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579 
 2) [Emby Media Server](https://Emby.media)  ---  Port 8920        
    
@@ -10,7 +10,7 @@ Media Managers
 1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
 2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 3) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
-4) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181        
+4) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181 *       
 5) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
 [Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
 6) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
@@ -20,7 +20,7 @@ Media Managers
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
 2) [NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
-3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
+3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080 *       
    
 Tools  
 1) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
@@ -35,7 +35,7 @@ VOIP Server
    
 Home Security 
 1) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
-2) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080
+2) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080 *   
   
 Email Server  
 1) [iRedMail](https://iredmail.org)  ---  Email Server with Firewall Ports  ---  Ports imap143/smtp587         
