@@ -1,8 +1,10 @@
 Media Servers
-1) [Plex Media Server](https://Plex.tv )  ---  Port used (ip of server):32400/web       
- [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port used (ip of server):33400      
+1) [Plex Media Server](https://Plex.tv )  ---  Port 32400/web       
+ [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port 33400      
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
-
+ [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181   
+ [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579
+    
 2) [Emby Media Server](https://Emby.media)  ---  Port used (ip of server):8920        
    
 Programs
