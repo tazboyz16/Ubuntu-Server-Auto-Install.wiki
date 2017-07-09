@@ -25,16 +25,16 @@ Programs
 13) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
   
 Ubuntu System install Programs - install by repository      
--Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH
---Letsencrypt  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew  ---  https://Letsencrypt.org     
+-Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH    
+--[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
 
 ------To be installed/Setup/Tried      
-LazyLibrarian --- Book Automation Finder/Manager --- Port used 5299 --- https://github.com/DobyTang/LazyLibrarian      
-Sonarr --- Show Automation Finder/Manager --- Port used 8989 --- http://Sonarr.tv      
-NZBGet --- Usenet Downloader --- Port Used 6789 --- https://github.com/nzbget/nzbget      
-Sabnzbd --- Usenet Downloader --- Port Used 8080 --- https://Sabnzbd.org      
-Jackett --- Add Custom Providers for Sonarr --- Port Used 9117 --- https://github.com/Jackett/Jackett      
-Radarr --- Video Automation Finder/Manager --- Port used 7878 --- https://github.com/Radarr/Radarr
+[LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
+[Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989       
+[NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
+[Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080        
+[Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
+[Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
       
 Muximux - HTPC Manager       
 PlexSync         
