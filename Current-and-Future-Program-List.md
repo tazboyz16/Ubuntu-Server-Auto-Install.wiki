@@ -8,7 +8,7 @@ Media Servers
  [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579 
 2) [Emby Media Server](https://Emby.media)  ---  Port 8920        
    
-Media Managers
+Media Finders/Managers
 1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
 2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 3) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
@@ -18,6 +18,8 @@ Media Managers
 6) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
 7) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
 8) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
+9) [HTPCManager](http://htpc.io/) --- HomeTheaterPC Manager ---  (ip of server)/htpc
+10) [Muximux](https://github.com/mescon/Muximux) --- HomeTheaterPC Manager  ---  (ip of server)/Muximux
    
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
@@ -47,8 +49,7 @@ Ubuntu System install Programs - install by repository
 -Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH    
 --[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
   
-------To be installed/Setup/Tried      
-Muximux - HomeTheaterPC Manager       
+------To be installed/Setup/Tried           
 PlexSync               
 Mopidy with mopify and Moped       
 Blue Iris  
