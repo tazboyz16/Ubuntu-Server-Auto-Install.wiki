@@ -4,10 +4,11 @@ Media Servers
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
 
 2) [Emby Media Server](https://Emby.media)  ---  Port used (ip of server):8920        
+   
+Programs
+1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081        
 
-4) SickRage  ---  Show Automation Finder/Manager  ---  Port used (ip of server):8081  ---  https://github.com/SickRage/SickRage      
-
-5) Mylar  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090  ---  https://github.com/evilhero/mylar      
+2) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port used (ip of server):8090        
 
 6) CouchPotato  ---  Video Automation Finder/Manager  ---  Port used (ip of server):5050  ---  https://github.com/CouchPotato/CouchPotatoServer      
 
