@@ -49,9 +49,11 @@ Ubuntu System install Programs - install by repository
 -Samba, Apache2, Phpmyadmin, MYSQL/MariaDB, SSH    
 --[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
   
-------To be installed/Setup/Tried           
-PlexSync               
-Mopidy with mopify and Moped       
-Blue Iris  
+------To be installed/Setup/Tried                        
+[Mopidy with mopify and Moped](https://www.mopidy.com/)       
+[Blue Iris](http://blueirissoftware.com/)  
+[Madsonic](http://beta.madsonic.org/pages/index.jsp)  
+[Organizr](https://github.com/causefx/Organizr)   
 
+  
 TS3 Update Script pastebin.com/M6iQ6RaY     
