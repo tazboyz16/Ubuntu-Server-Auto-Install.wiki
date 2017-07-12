@@ -3,10 +3,10 @@ All Programs with ' * ' have conflicting Port numbers
 Media Servers   
 1) [Emby Media Server](https://Emby.media)  ---  Port 8920        
 2) [Plex Media Server](https://Plex.tv )  ---  Port 32400/web       
- [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port 33400      
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
  [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181 *  
- [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579 
+ [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579    
+ [WebTools Plex Addon](https://github.com/ukdtom/WebTools.bundle) --- Port 33400      
    
 Media Finders/Managers
 1) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
