@@ -28,19 +28,20 @@ Downloaders
 3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080 *       
    
 Tools  
-1) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
+1) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
 2) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
-3) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
+3) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
 
 VOIP Server
-1) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
-2) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
+1) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
  [Youtube-DL](https://github.com/rg3/youtube-dl)  ---  Video Streamer for SinusBot         
  [Sinusbot install script](https://Sinusbot-installer.de)      
+2) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
    
 Home Security 
-1) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
-2) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080 *   
+1) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080 *   
+2) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
+
   
 Email Server  
 1) [iRedMail](https://iredmail.org)  ---  Email Server with Firewall Ports  ---  Ports imap143/smtp587         
