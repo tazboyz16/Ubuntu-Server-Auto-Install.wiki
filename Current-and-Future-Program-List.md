@@ -3,7 +3,8 @@ All Programs with ' * ' have conflicting Port numbers with another program
 Media Servers   
 1) [Emby Media Server](https://Emby.media)  --- Full Media Server ---  Port 8920        
 2) [Madsonic](http://beta.madsonic.org/pages/index.jsp) --- Music Media Server --- Port 4040      
-3) [Plex Media Server](https://Plex.tv )  --- Full Media Server --- Port 32400/web       
+3) [Mopidy with mopify and Moped](https://www.mopidy.com/) --- Music Media Server --- Port 6600      
+4) [Plex Media Server](https://Plex.tv )  --- Full Media Server --- Port 32400/web       
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
  [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181 *  
  [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579    
@@ -16,15 +17,12 @@ Media Finders/Managers
 4) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299    
 5) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 6) [Muximux](https://github.com/mescon/Muximux) --- HomeTheaterPC Manager  ---  (ip of server)/Muximux     
-7) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
-8) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
-9) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
+7) [Organizr](https://github.com/causefx/Organizr) --- HomeTheaterPC Manager --- ip/Organizr   
+8) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
+9) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
+10) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
 [Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr and Radarr --- Port 9117       
-10) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
-
-[Mopidy with mopify and Moped](https://www.mopidy.com/)       
-
-[Organizr](https://github.com/causefx/Organizr)   ip/Organizr   
+11) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
    
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
