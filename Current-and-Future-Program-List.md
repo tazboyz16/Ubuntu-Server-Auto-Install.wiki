@@ -53,7 +53,6 @@ Ubuntu System install Programs - install by repository
   
 ------To be installed/Setup/Tried                        
 [Mopidy with mopify and Moped](https://www.mopidy.com/)       
-[Blue Iris](http://blueirissoftware.com/)  
 [Madsonic](http://beta.madsonic.org/pages/index.jsp)  -Port 4040
 [Organizr](https://github.com/causefx/Organizr)   ip/Organizr
 
