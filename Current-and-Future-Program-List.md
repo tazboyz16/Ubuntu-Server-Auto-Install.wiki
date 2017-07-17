@@ -1,4 +1,4 @@
-All Programs with ' * ' have conflicting Port numbers  
+All Programs with ' * ' have conflicting Port numbers with another program  
   
 Media Servers   
 1) [Emby Media Server](https://Emby.media)  --- Full Media Server ---  Port 8920        
