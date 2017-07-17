@@ -1,6 +1,10 @@
-
-**(Update/Upcoming 6/27/17)** - I will be updating Scripts and Programs to be installed under /opt   
-due to less script edits plus easier location to access vs Admin home dir   
-   
-   **-Edit(7/15/17):** Before uploading the change Im still going throu each Program make sure it runs by itself before upload.   
-Should be posted here in a week for Release V0.2 
+**Future Planning**   
+-Create Variables in beginning of Scripts vs Finding in the scripts the xxxusernamexxx, xxxpasswordxxx, and etc for it could vary based on Script what the inquiry is for   
+  
+-make sure its grabbing newest release - 7-15-17 came out with new one vs one on github for youtube-dl   
+  
+-Convert Scripts over to /opt   
+    ^Working in Progress as of 6/27/17
+  
+**Update Releases**
+v0.1 (6/20/17) - Beta Scripts of Currently Setup Scripts for Install 
