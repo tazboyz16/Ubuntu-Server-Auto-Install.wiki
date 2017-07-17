@@ -1,8 +1,9 @@
 All Programs with ' * ' have conflicting Port numbers  
   
 Media Servers   
-1) [Emby Media Server](https://Emby.media)  ---  Port 8920        
-2) [Plex Media Server](https://Plex.tv )  ---  Port 32400/web       
+1) [Emby Media Server](https://Emby.media)  --- Full Media Server ---  Port 8920        
+2) [Madsonic](http://beta.madsonic.org/pages/index.jsp) --- Music Media Server --- Port 4040      
+3) [Plex Media Server](https://Plex.tv )  --- Full Media Server --- Port 32400/web       
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
  [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181 *  
  [PlexRequests(Ombi)](https://github.com/tidusjar/Ombi)  --- Port 3579    
@@ -12,7 +13,7 @@ Media Finders/Managers
 1) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
 2) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181 *       
 3) [HTPCManager](http://htpc.io/) --- HomeTheaterPC Manager ---  (ip of server)/htpc    
-4) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299       
+4) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299    
 5) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 6) [Muximux](https://github.com/mescon/Muximux) --- HomeTheaterPC Manager  ---  (ip of server)/Muximux     
 7) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
@@ -21,6 +22,9 @@ Media Finders/Managers
 [Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr and Radarr --- Port 9117       
 10) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
 
+[Mopidy with mopify and Moped](https://www.mopidy.com/)       
+
+[Organizr](https://github.com/causefx/Organizr)   ip/Organizr   
    
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
@@ -31,7 +35,7 @@ Tools
 1) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
 2) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
 3) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
-
+  
 VOIP Server
 1) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
  [Youtube-DL](https://github.com/rg3/youtube-dl)  ---  Video Streamer for SinusBot         
@@ -41,7 +45,6 @@ VOIP Server
 Home Security 
 1) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080 *   
 2) [ZoneMinder](https://Zoneminder.com)  ---  Home Security Server  ---  (ip of server)/zm    
-
   
 Email Server  
 1) [iRedMail](https://iredmail.org)  ---  Email Server with Firewall Ports  ---  Ports imap143/smtp587         
@@ -52,9 +55,5 @@ Ubuntu System install Programs - install by repository
 --[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
   
 ------To be installed/Setup/Tried                        
-[Mopidy with mopify and Moped](https://www.mopidy.com/)       
-[Madsonic](http://beta.madsonic.org/pages/index.jsp)  -Port 4040
-[Organizr](https://github.com/causefx/Organizr)   ip/Organizr
 
-  
-TS3 Update Script pastebin.com/M6iQ6RaY     
+*Unknown Arthur* - TS3 Update Script pastebin.com/M6iQ6RaY     
