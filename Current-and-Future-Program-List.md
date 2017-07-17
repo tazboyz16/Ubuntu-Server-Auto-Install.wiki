@@ -18,7 +18,7 @@ Media Finders/Managers
 7) [Radarr](https://github.com/Radarr/Radarr) --- Video Automation Finder/Manager --- Port 7878 
 8) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
 9) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
-[Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr --- Port 9117       
+[Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr and Radarr --- Port 9117       
 10) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2022     
 
    
