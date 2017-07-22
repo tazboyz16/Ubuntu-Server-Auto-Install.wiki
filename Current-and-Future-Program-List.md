@@ -2,6 +2,8 @@ All Programs with ' * ' have conflicting Port numbers with another program
   
 Media Servers   
 1) [Emby Media Server](https://Emby.media)  --- Full Media Server ---  Port 8920        
+2) [Kodi](https://kodi.tv/) --- Full Media Server with Desktop GUI 
+ [Kodi install for Ubuntu Server](https://github.com/abacao/Kodi17-UbuntuServer)
 2) [Madsonic](http://beta.madsonic.org/pages/index.jsp) --- Music Media Server --- Port 4040      
 3) [Mopidy with mopify and Moped](https://www.mopidy.com/) --- Music Media Server --- Port 6600      
 4) [Plex Media Server](https://Plex.tv )  --- Full Media Server --- Port 32400/web       
