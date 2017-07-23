@@ -15,7 +15,7 @@ Media Servers
 Media Finders/Managers   
 1) [CouchPotato](https://github.com/CouchPotato/CouchPotatoServer)  ---  Video Automation Finder/Manager  ---  Port 5050   
 2) [Headphones](https://github.com/rembo10/headphones)  ---  Music Automation Finder/Manager  ---  Port 8181 *       
-3) [HTPCManager](http://htpc.io/) --- HomeTheaterPC Manager ---  (ip of server)/htpc    
+3) [HTPCManager](http://htpc.io/) --- HomeTheaterPC Manager ---  Port 8085    
 4) [LazyLibrarian](https://github.com/DobyTang/LazyLibrarian) --- Book Automation Finder/Manager --- Port 5299    
 5) [Mylar](https://github.com/evilhero/mylar)  ---  Comic Automation Finder/Manager  ---  Port 8090  
 6) [Muximux](https://github.com/mescon/Muximux) --- HomeTheaterPC Manager  ---  (ip of server)/Muximux     
