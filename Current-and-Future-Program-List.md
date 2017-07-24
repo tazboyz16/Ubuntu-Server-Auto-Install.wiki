@@ -40,7 +40,7 @@ VOIP Server
 1) [Sinusbot](http://Sinusbot.com)  ---  Music Server For TS3  ---  Port 8087         
  [Youtube-DL](https://github.com/rg3/youtube-dl)  ---  Video Streamer for SinusBot         
  [Sinusbot install script](https://Sinusbot-installer.de)      
-2) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports 9987/10011/30033       
+2) [Teamspeak3 Server](http://Teamspeak.com)  ---  Voip Chat  ---  Ports Voice-9987/ServerQuery-10011/File Transfer-30033/License Check-2008       
    
 Home Security 
 1) [Shinobi](https://shinobi.video/) ---  Home Security Server -- Port 8080 *   
