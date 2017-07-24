@@ -1,4 +1,7 @@
-Steps on Ubuntu Desktop to create the Custom ISO
+Steps on Ubuntu Desktop to create the Custom ISO    
+Credit for beginning work on Creating Custom Auto Install Server ISO   
+https://pricklytech.wordpress.com/2013/04/21/ubuntu-server-unattended-installation-custom-cd/   
+
 1) sudo mkdir -p /mnt/iso
 2) cd Downloads (or location of Ubuntu iso)
 3) sudo mount -o loop UbuntuServer.iso /mnt/iso
