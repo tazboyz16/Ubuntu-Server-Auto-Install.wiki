@@ -34,6 +34,7 @@ Downloaders
 Tools  
 1) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
 2) [Noip2](http://Noip.com)  ---  Updates IP for Noip DDNS  ---  Port 8254          
+--Might look into Noipy for it supports Multiple DDNS services   
 3) [Webmin](http://Webmin.com)  ---  Admin Server Web UI  ---  Port 10000   
   
 VOIP Server
