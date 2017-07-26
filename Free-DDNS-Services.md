@@ -9,3 +9,6 @@
 3) www.namecheap.com
 4) http://www.dnsexit.com/
 5) changeip.com
+6) http://www.dnsdynamic.org/
+7) https://duckdns.org/
+8) https://zonomi.com/
