@@ -56,5 +56,4 @@ Ubuntu System install Programs - install by repository
 --[Letsencrypt](https://Letsencrypt.org)  ---  Free SSL Cert Creator  --- Ports required is 80/443 for install/renew        
   
 ------To be installed/Setup/Tried                        
-
-*Unknown Arthur* - TS3 Update Script pastebin.com/M6iQ6RaY     
+ 
