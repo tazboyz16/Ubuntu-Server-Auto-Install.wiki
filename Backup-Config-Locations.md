@@ -2,8 +2,8 @@
 Apache - /var/www/html  
 CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf and /data folder  
 Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
-*Emby Server - /var/lib/emby-server/config/system.xml 
-*HTPCManager - /opt/htpcmanager/userdata  
+*Emby Server - /var/lib/emby-server/config/system.xml    
+*HTPCManager - /opt/htpcmanager/userdata    
 HeadPhones - /opt/headphones/config.ini and /data folder  
 *Jackett - /opt/Jackett/ServerConfig.json  
 *Lazylibrarian - /opt/lazylibrarian/lazylibrarian.ini  
