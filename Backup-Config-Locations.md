@@ -3,6 +3,7 @@ Apache - /var/www/html
 CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf and /data folder  
 Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
 *Emby Server - /var/lib/emby-server/config/system.xml    
+(in Codeanywhere with Ubunut14.04 its under the bin/Program-data/config/system.xml)     
 *HTPCManager - /opt/htpcmanager/userdata    
 HeadPhones - /opt/headphones/config.ini and /data folder  
 *Jackett - /opt/Jackett/ServerConfig.json  
