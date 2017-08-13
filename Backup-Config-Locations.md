@@ -14,7 +14,7 @@ Mylar - /opt/mylar/config.ini  and /data and the /cache Folders
 *Plex - (/var/lib/plexmediaserver/Library/Application Support/Plex Media Server - Main Folder)  
 *Ombi (Plex Requests) -  /opt/ombi/Ombi.sqlite     
 *PlexPy -  
-*Radarr - /opt/ProgramData/Radarr/.config/Radarr for config.xml and the databases
+Radarr - /opt/ProgramData/Radarr/.config/Radarr for config.xml and the databases     
 *Shinobi -  
 Sickrage - /opt/SickRage/ for folder Cache and Files failed.db,sickbeard.db, and cache.db   
 *SinusBot - (according to forums its the data folder... will be testing out)  
