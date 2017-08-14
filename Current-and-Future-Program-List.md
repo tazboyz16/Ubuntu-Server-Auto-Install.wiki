@@ -22,7 +22,7 @@ Media Finders/Managers
 9) [SickRage](https://github.com/SickRage/SickRage)  ---  Show Automation Finder/Manager  --- Port 8081  
 10) [Sonarr](http://Sonarr.tv) --- Show Automation Finder/Manager --- Port 8989        
 [Jackett](https://github.com/Jackett/Jackett) --- Add Custom Providers for Sonarr and Radarr --- Port 9117       
-11) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2202 for library, 2203 for Admin     
+11) [Ubooquity](https://vaemendis.net/ubooquity/) - Comic and ebook Manager --- Port 2202 for library, 2203/admin for Admin page     
    
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
