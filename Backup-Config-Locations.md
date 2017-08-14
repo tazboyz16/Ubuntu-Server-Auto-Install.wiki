@@ -1,4 +1,5 @@
 --Ones with "*" I have yet to test for the Config Files--    
+  
 Apache - /var/www/html   
 
 CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf and /data folder  
