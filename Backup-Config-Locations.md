@@ -40,7 +40,7 @@ Sickrage - /opt/SickRage/ for folder Cache and Files failed.db,sickbeard.db, and
 
 TeamSpeak3 -   
 
-*Ubooquity - /opt/Ubooquity Files preferences.json(settings), ubooquity─5.mv.db(for metadata), webadmin.cred(admin passwd)  
+*Ubooquity - /opt/Ubooquity Files preferences.json(settings), ubooquity-5.mv.db(for metadata), webadmin.cred(admin passwd)  
 
 Webmin - /etc/webmin/system-status/config and /etc/webmin/miniserv.conf  
 
