@@ -7,7 +7,7 @@ CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf and /data 
 Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
 
 *Emby Server - /var/lib/emby-server/config/system.xml    
-(in Codeanywhere with Ubunut14.04 its under the bin/ProgramData-Server/config/system.xml)     
+(Ubunut14.04 its under the bin/ProgramData-Server/config/system.xml)     
 
 *HTPCManager - /opt/htpcmanager/userdata    
 
