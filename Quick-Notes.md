@@ -5,3 +5,6 @@ SSLCertificateFile /etc/apache2/ssl/apache.crt
 SSLCertificateKeyFile /etc/apache2/ssl/apache.key
 
 xxxusernamexxx, xxxpasswordxxx, and xxxdomainxxx, xxxPCnamexxx
+
+
+http://php.net/manual/en/timezones.php for list of Linux timezones
