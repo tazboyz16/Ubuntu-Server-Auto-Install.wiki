@@ -9,7 +9,7 @@ xxxusernamexxx, xxxpasswordxxx, and xxxdomainxxx, xxxPCnamexxx
 
 http://php.net/manual/en/timezones.php for list of Linux timezones
 
-https://stopemailfraud.proofpoint.com/spf - has creation steps for SPF and DMARC records 
+https://www.dynu.com/en-US/NetworkTools -  For SPF and DKIM record wizards
 
 https://www.dynu.com/en-US/Email/Outbound-SMTP-Relay - for the smtp relay when setting up iRedmail   
 
