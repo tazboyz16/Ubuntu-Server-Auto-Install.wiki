@@ -31,7 +31,7 @@ Mylar - /opt/mylar/config.ini  and /data and the /cache Folders
 
 Radarr - /opt/ProgramData/Radarr/.config/Radarr for config.xml and the databases     
 
-*Shinobi -  
+*Shinobi - conf.json  
 
 Sickrage - /opt/SickRage/ for folder Cache and Files failed.db,sickbeard.db, and cache.db   
 
