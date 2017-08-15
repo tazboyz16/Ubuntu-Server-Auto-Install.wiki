@@ -8,3 +8,5 @@ xxxusernamexxx, xxxpasswordxxx, and xxxdomainxxx, xxxPCnamexxx
 
 
 http://php.net/manual/en/timezones.php for list of Linux timezones
+
+https://stopemailfraud.proofpoint.com/spf - has creation steps for SPF and DMARC records 
