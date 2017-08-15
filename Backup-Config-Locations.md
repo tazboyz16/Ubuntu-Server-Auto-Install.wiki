@@ -27,7 +27,7 @@ Mylar - /opt/mylar/config.ini  and /data and the /cache Folders
 
 *Ombi (Plex Requests) -  /opt/ombi/Ombi.sqlite     
 
-*PlexPy -  
+*PlexPy -  plexpy.db, config.ini,
 
 Radarr - /opt/ProgramData/Radarr/.config/Radarr for config.xml and the databases     
 
