@@ -1,12 +1,9 @@
+##Most of this will not be need for its all going be move to a Variable Config file 
 
 1)ks-example.cfg - Copy everything below %packages to your ks.cfg  
-  **Myapps Folder**  
-1)Cleanup.sh - Change xxxusernamexxx  
-2)FirstbootInstall.sh - Change xxxusernamexxx  
   **Install/Apache2 Folder**  
 1)000-default.conf - Change xxxusernamexxx and xxxdomainxxx  
-2)Apache2-install.sh - Change xxxusernamexxx  
-3)Certbot.sh - Change xxxusernamexxx and xxxdomainxxx  
+3)Certbot.sh - Change xxxdomainxxx  
 4)Mysql.sh - Change xxxusernamexxx and xxxpasswordxxx   
 5)cli.ini - Change xxxusernamexxx and xxxdomainxxx  
 6)Add www.tar.bz2 of your current backup and enable restore in installer  
