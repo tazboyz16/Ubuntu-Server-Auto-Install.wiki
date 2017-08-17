@@ -17,3 +17,5 @@ https://www.dynu.com/Support/DownloadFile/31 - ubuntu 16 Dynu Client
 
 
 https://mattijsblog.wordpress.com/2016/09/06/reverse-proxy-apache-for-couchpotato-sickrage-transmission-sabnzbd/
+
+http://forum.xbian.org/thread-1994.html
