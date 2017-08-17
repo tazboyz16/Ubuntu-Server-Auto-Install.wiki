@@ -14,3 +14,6 @@ https://www.dynu.com/en-US/NetworkTools -  For SPF and DKIM record wizards
 https://www.dynu.com/en-US/Email/Outbound-SMTP-Relay - for the smtp relay when setting up iRedmail   
 
 https://www.dynu.com/Support/DownloadFile/31 - ubuntu 16 Dynu Client
+
+
+https://mattijsblog.wordpress.com/2016/09/06/reverse-proxy-apache-for-couchpotato-sickrage-transmission-sabnzbd/
