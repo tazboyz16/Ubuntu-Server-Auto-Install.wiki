@@ -3,7 +3,7 @@ All Programs with ' * ' have conflicting Port numbers with another program
 Media Servers   
 1) [Emby Media Server](https://Emby.media)  --- Full Media Server ---  Port http:8096 & https:8920        
 2) [Madsonic](http://beta.madsonic.org/pages/index.jsp) --- Music Media Server --- Port 4040      
-3) [Mopidy](https://www.mopidy.com/) with [Mopify] and [Moped](https://github.com/martijnboland/moped) --- Music Media Server --- Port 6600      
+3) [Mopidy](https://www.mopidy.com/) with [Mopify](https://github.com/dirkgroenen/mopidy-mopify) and [Moped](https://github.com/martijnboland/moped) --- Music Media Server --- Port 6600      
 4) [Plex Media Server](https://Plex.tv )  --- Full Media Server --- Port 32400/web       
  [Plex Update Script](https://github.com/mrworf/plexupdate)          
  [PlexPy](https://github.com/JonnyWong16/plexpy) --- Port 8181 *  
