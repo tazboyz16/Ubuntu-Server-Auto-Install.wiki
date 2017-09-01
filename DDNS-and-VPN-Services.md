@@ -6,3 +6,4 @@ https://my.freenom.com - Provided a free Domain ane for 12 months for Free with 
 Just have to update the NameServers in freenom to Your DDNS NameServers to have the DDNS service     
 
 I use Windscribe for VPN i have Free account tweeted for 15gb free. I dont know how long this Claim coupon will stay active "50GBFREE" will upgrade to 50gb limit
+Also https://windscribe.com/?affid=423pobg0 will allow increase on GB per month
