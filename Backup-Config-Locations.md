@@ -18,6 +18,8 @@ Lazylibrarian - /opt/lazylibrarian/lazylibrarian.ini
 
 *Madsonic - /var/madsonic/madsonic.properties and /var/madsonic/db  
 
+*Mopidy - ~/.config/mopidy/mopidy.conf
+
 *Muximux - /var/www/muximux/settings.ini.php and /var/www/muximux/muximux.log   
 
 Mylar - /opt/mylar/config.ini  and /data and the /cache Folders      
