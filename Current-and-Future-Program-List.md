@@ -27,7 +27,8 @@ Media Finders/Managers
 Downloaders   
 1) [Deluge w/ Web UI](http://Deluge-torrent.org)  ---  P2P/Torrent Downloader  ---  Port 8112    
 2) [NZBGet](https://github.com/nzbget/nzbget) --- Usenet Downloader --- Port 6789      
-3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080 *       
+3) [Sabnzbd](https://Sabnzbd.org) --- Usenet Downloader --- Port 8080 *      
+4) [NzbHydra]() --- Usenet Downloader --- 5075   
    
 Tools  
 1) [Grive](https://github.com/vitalif/grive2)  ---  Google Drive Sync       
