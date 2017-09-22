@@ -6,7 +6,7 @@ CouchPotato - /opt/ProgramData/couchpotato/.couchpotato/settings.conf and /data 
 
 Deluged - /var/lib/deluge/.config/deluge for both web.conf and core.conf  
 
-*Emby Server - /var/lib/emby-server/config/system.xml      
+*Emby Server - /var/lib/emby-server/config/system.xml (going just copy full config folder)     
 
 *HTPCManager - /opt/htpcmanager/userdata    
 
